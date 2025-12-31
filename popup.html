@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 220px; font-family: sans-serif; background: #1e1f20; color: white; padding: 15px; }
+    h3 { font-size: 14px; margin-top: 0; color: #a8c7fa; }
+    button { 
+      width: 100%; padding: 10px; margin-bottom: 8px; cursor: pointer;
+      background: #333537; color: white; border: 1px solid #444746; border-radius: 6px;
+    }
+    button:hover { background: #444746; }
+  </style>
+</head>
+<body>
+  <h3>Local Data Manager</h3>
+  <button id="exportBtn">Backup History (JSON)</button>
+  <button id="importBtn">Restore History</button>
+  <input type="file" id="fileIn" style="display:none" accept=".json">
+  <div id="status" style="font-size:11px; color:#888; text-align:center;"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
