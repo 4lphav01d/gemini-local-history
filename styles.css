@@ -1,0 +1,53 @@
+#glhp-sidebar {
+  margin: 16px 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.glhp-header {
+  font-size: 11px;
+  font-weight: 600;
+  color: #c4c7c5;
+  padding: 0 12px 8px;
+  letter-spacing: 0.5px;
+}
+
+#glhp-search {
+  width: calc(100% - 24px);
+  margin: 0 12px 12px;
+  background: #282a2c;
+  border: 1px solid #444746;
+  border-radius: 8px;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+}
+
+#glhp-search:focus {
+  outline: 1px solid #a8c7fa;
+  border-color: #a8c7fa;
+}
+
+.glhp-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  margin: 2px 8px;
+  border-radius: 8px;
+  color: #e3e3e3;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.glhp-item:hover {
+  background-color: #333537;
+}
+
+.glhp-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
